@@ -18,7 +18,13 @@ Some of the main features include:
 ## Screenshots
 
 <!-- Add screenshots of the platform here -->
-<img width="1229" height="432" alt="Screenshot 2026-12-01 at 8 34 44 AM" src="https://github.com/user-attachments/assets/bfdee9de-f134-4145-aa70-fd7e9b0d5756" /><img width="1224" height="918" alt="Screenshot 2026-12-01 at 8 38 44 AM" src="https://github.com/user-attachments/assets/d1dbf07d-41d8-4c1e-a114-8f06434c11fc" />
+### Platform Overview
+<img width="1229" height="432" alt="Screenshot 2026-12-01 at 8 34 44 AM" src="https://github.com/user-attachments/assets/bfdee9de-f134-4145-aa70-fd7e9b0d5756" />
+
+### Antibody Design and Sequence Input
+<img width="1224" height="918" alt="Screenshot 2026-12-01 at 8 38 44 AM" src="https://github.com/user-attachments/assets/d1dbf07d-41d8-4c1e-a114-8f06434c11fc" />
+
+### Antibody Format Screening and Analysis
 <img width="1219" height="916" alt="Screenshot 2026-12-01 at 8 39 10 AM" src="https://github.com/user-attachments/assets/219b0476-6fe4-461c-899c-4cec4011808d" />
 
 
