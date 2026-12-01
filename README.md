@@ -1,34 +1,27 @@
 # SYNBA
-Computational framework for bispecific antibody engineering and experimental analysis.
 
-SYNBA is a computational biology platform that I have been working on alongside Ahmed Elbasty through the Frontier Computational Biology Research Lab (FCBRL). The platform is designed to assist researchers with bispecific antibody engineering and experimental data analysis.
+SYNBA is a computational biology platform that I've been developing with Ahmed Elbasty through FCBRL (Frontier Computational Biology Research Lab). We started this project with the goal of making bispecific antibody engineering and experimental data analysis more accessible to researchers.
 
-Features
+## Features
 
-Antibody sequence generation and analysis
+- Antibody sequence generation and analysis
+- Support for multiple bispecific antibody architectures
+- Experimental data analysis and visualization
+- Computational verification and sequence tracking
 
-Support for multiple bispecific antibody architectures
+## My Involvement
 
-Experimental data analysis and visualization
+Along with working on the development and testing of SYNBA, I am also the primarly handler of the marketing and academic outreach for the platform. A large part of my role has been connecting with researchers, gathering feedback and exploring how SYNBA could be used in actual research.
 
-Computational verification and reproducibility
+Through our outreach, we've held discussions with PhD students from IIT and a professor from Purdue University regarding the platform, its potential applications and opportunities for collaboration.
 
-My Involvement
+I'm also currently co-authoring a research paper covering the platform's methodology, computational results and limitations.
 
-Collaborative platform development and testing
+## Links
 
-Research and technical documentation
+- [SYNBA](https://synba.fcbrl.com)
+- [FCBRL](https://fcbrl.com)
 
-Academic outreach and researcher engagement
+## Source Code
 
-Co-authoring an upcoming research manuscript
-
-Links
-
-Live Application: https://synba.fcbrl.com
-
-Research Lab: https://fcbrl.com
-
-Source Code
-
-This repository serves as a project showcase. The application's source code is not publicly available here.
+SYNBA is an ongoing collaborative research project, so the source code is not currently available in this repository. This repository is meant to showcase the platform and my involvement in its development.
